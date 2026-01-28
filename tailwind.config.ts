@@ -62,7 +62,11 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				}
+				},
+				// TrustWave brand colors
+				'tw-purple': 'hsl(var(--tw-purple))',
+				'tw-cyan': 'hsl(var(--tw-cyan))',
+				'tw-success': 'hsl(var(--tw-success))'
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
